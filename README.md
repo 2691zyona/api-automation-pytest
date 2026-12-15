@@ -1,0 +1,1 @@
+![Pytest API Tests](https://github.com/2691zyona/api-automation-pytest/actions/workflows/pytest.yml/badge.svg)
